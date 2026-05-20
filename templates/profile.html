@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>A Novel Hybrid Image Synthesis-Mapping Framework for Steganography without Embedding</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="/static/img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Poppins:wght@200;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="/static/lib/animate/animate.min.css" rel="stylesheet">
+    <link href="/static/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="/static/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light p-0">
+                <a href="#" class="navbar-brand">
+                    <h2 class="text-white">Image Synthesis</h2>
+                </a>
+                <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a href="{{url_for('home')}}" class="nav-item nav-link">Home</a>
+                        <a href="{{url_for('search')}}" class="nav-item nav-link">Search</a>
+                        <a href="{{url_for('requests')}}" class="nav-item nav-link">Requests</a>
+                        <a href="{{url_for('chat1')}}" class="nav-item nav-link">Chat</a>
+                        <a href="{{url_for('profile')}}" class="nav-item nav-link active">Profile</a>
+                        <a href="{{url_for('logout')}}" class="nav-item nav-link">Logout</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid bg-primary hero-header mb-5">
+        <div class="container text-center">
+            <h1 class="display-4 text-white mb-3 animated slideInDown">Prediction Section</h1>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+    <!-- Contact Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row g-5 justify-content-center">
+                <div class="col-lg-7">
+                    <div class="wow fadeIn" data-wow-delay="0.3s">
+                        <div class="row g-3">
+                            <div style="background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
+                                <h2 style="font-family: 'Arial', sans-serif; color: #333; text-align: center;">Profile Details:</h2>
+                                <div style="margin-left: 0px; margin-top: 20px; font-family: 'Verdana', sans-serif;">
+                                    <ul style="list-style-type: none; padding-left: 0;">
+                                        <li style="margin-bottom: 10px; font-size: 18px; color: #555;">
+                                            <center>
+                                                <img src="data:image/jpeg;base64,{{ data[6] }}" height="200px" width="200px"><br>
+                                            
+                                                <table>
+
+                                                    <tr>
+                                                        <td>
+                                                            <span style="font-weight: bold; color: #28a745;">User Name </span>
+                                                        </td>
+                                                        <td> : </td>
+                                                        <td>
+                                                            {{data[1]}}
+                                                        </td>
+                                                    </tr><br>
+
+                                                    <tr>
+                                                        <td>
+                                                            <span style="font-weight: bold; color: #28a745;">Email Id </span>
+                                                        </td>
+                                                        <td> : </td>
+                                                        <td>
+                                                            {{data[2]}}
+                                                        </td>
+                                                    </tr><br>
+
+                                                    <tr>
+                                                        <td>
+                                                            <span style="font-weight: bold; color: #28a745;">Mobile Number </span>
+                                                        </td>
+                                                        <td> : </td>
+                                                        <td>
+                                                            {{data[3]}}
+                                                        </td>
+                                                    </tr><br>
+
+                                                    <tr>
+                                                        <td>
+                                                            <span style="font-weight: bold; color: #28a745;">Address </span>
+                                                        </td>
+                                                        <td> : </td>
+                                                        <td>
+                                                            {{data[4]}}
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </center>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Contact End -->
+        
+    {% if message %}
+        <script>
+            alert("{{message}}")
+        </script>
+    {% endif %}
+   
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/lib/wow/wow.min.js"></script>
+    <script src="/static/lib/easing/easing.min.js"></script>
+    <script src="/static/lib/waypoints/waypoints.min.js"></script>
+    <script src="/static/lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="/static/js/main.js"></script>
+</body>
+
+</html>
